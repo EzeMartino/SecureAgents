@@ -1,0 +1,75 @@
+# Build output
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/TestResults/
+**/artifacts/
+
+# .NET user and IDE files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# .NET local tooling and packages
+**/.dotnet/
+**/.store/
+*.nupkg
+*.snupkg
+packages/
+
+# ASP.NET local configuration and secrets
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/appsettings.*.local.json
+*.pfx
+*.p12
+*.key
+*.pem
+
+# React, Vite, and Node dependencies
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+**/.vite/
+**/.vite-inspect/
+**/coverage/
+
+# JavaScript and package manager logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+vite-*.out.log
+vite-*.err.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python and CSnakes local runtime
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
