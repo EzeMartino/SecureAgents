@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Agentes.AppHost/Agentes.AppHost.csproj" />
+  <Project Path="Agentes.Backend/Agents.Backend.csproj" />
+  <Project Path="Agentes.ServiceDefaults/Agentes.ServiceDefaults.csproj" />
+  <Project Path="Agentes.Tests/Agents.Tests.csproj" />
+</Solution>
